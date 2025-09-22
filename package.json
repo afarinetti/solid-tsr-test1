@@ -9,10 +9,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@tailwindcss/typography": "^0.5.18",
-    "@tailwindcss/vite": "^4.1.13",
-    "solid-js": "^1.9.9",
-    "tailwindcss": "^4.1.13"
+    "@fontsource/fira-code": "^5.2.7",
+    "@fontsource/inter": "^5.2.8",
+    "solid-js": "^1.9.9"
   },
   "devDependencies": {
     "typescript": "~5.8.3",
