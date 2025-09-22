@@ -1,0 +1,13 @@
+{
+  "plugins": [
+    "unicorn",
+    "typescript",
+    "oxc",
+    "node",
+    "jsx-a11y",
+    "promise",
+    "regex",
+    "import",
+    "typescript"
+  ]
+}
